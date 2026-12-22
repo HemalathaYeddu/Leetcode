@@ -1,6 +1,6 @@
 # 📝 Power of Three (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/power-of-three/?utm_source=chatgpt.com)
+🔗 [Problem Link](https://leetcode.com/problems/power-of-three)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Plaintext-blue)
 
