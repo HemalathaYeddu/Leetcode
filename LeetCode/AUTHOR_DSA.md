@@ -20,7 +20,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Harshad Number
 - [ ] Check if Number is Fascinating
 - [ ] Rotated Digits
-- [x] [Happy Number](./Java/Easy/Happy Number/)
+- [x] [Happy Number](./Java/Easy/202. Happy Number/)
 
 ### 📂 MODULE  2.3: FACTORS, DIVISORS & PERFECT
 - [ ] Three Divisors
